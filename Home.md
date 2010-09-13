@@ -1,0 +1,1 @@
+Welcome to the clojure-maven-plugin wiki!
